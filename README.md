@@ -86,12 +86,14 @@ My work spans the full data and AI lifecycle—from data collection, preprocessi
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RaahimaPeracha&theme=tokyonight&hide_border=true&border_radius=12" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaahimaPeracha&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" height="150" />
+<img src="https://streak-stats.demolab.com?user=RaahimaPeracha&theme=tokyonight&hide_border=true&border_radius=12" height="165" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RaahimaPeracha&bg_color=0d1117&color=00E5FF&line=0e75b6&point=ffffff&area=true&area_color=0e75b6&hide_border=true&radius=12" width="100%" alt="Contribution graph" />
+<img src="https://img.shields.io/github/followers/RaahimaPeracha?label=Followers&style=for-the-badge&color=0e75b6&logo=github&logoColor=white" />
+<img src="https://img.shields.io/github/stars/RaahimaPeracha?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=00A8CC&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Top_Language-Python-0e75b6?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Focus-ML_%26_Data_Science-00A8CC?style=for-the-badge" />
 
 </div>
 
