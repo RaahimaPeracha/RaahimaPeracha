@@ -90,10 +90,7 @@ My work spans the full data and AI lifecycle—from data collection, preprocessi
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/RaahimaPeracha?label=Followers&style=for-the-badge&color=0e75b6&logo=github&logoColor=white" />
-<img src="https://img.shields.io/github/stars/RaahimaPeracha?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=00A8CC&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Top_Language-Python-0e75b6?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-ML_%26_Data_Science-00A8CC?style=for-the-badge" />
+<img src="./metrics.isocalendar.svg" alt="3D Isometric Contribution Graph" />
 
 </div>
 
